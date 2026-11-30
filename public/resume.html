@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Deepali Kumari — Curriculum Vitae</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --ink: #12100e;
+        --muted: #5d554e;
+        --line: #ded7cf;
+        --accent: #b85c27;
+        --paper: #fdfbf7;
+      }
+      * { box-sizing: border-box; }
+      html { background: #e8e2da; }
+      body {
+        margin: 0;
+        padding: 40px 16px 80px;
+        background: #e8e2da;
+        color: var(--ink);
+        font-family: "Inter Tight", system-ui, sans-serif;
+        font-size: 10.4pt;
+        line-height: 1.5;
+        -webkit-font-smoothing: antialiased;
+      }
+      .page {
+        width: 210mm;
+        min-height: 297mm;
+        margin: 0 auto;
+        padding: 16mm 17mm;
+        background: var(--paper);
+        box-shadow: 0 24px 70px -30px rgba(0, 0, 0, 0.5);
+      }
+      .toolbar {
+        width: 210mm;
+        max-width: 100%;
+        margin: 0 auto 14px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 9px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #6b6259;
+      }
+      .toolbar button {
+        border: 1px solid #c9c0b6;
+        background: #fffdf9;
+        color: #12100e;
+        padding: 8px 16px;
+        border-radius: 99px;
+        font: inherit;
+        cursor: pointer;
+        letter-spacing: 0.1em;
+      }
+      .toolbar button:hover { border-color: var(--accent); color: var(--accent); }
+
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        gap: 24px;
+        padding-bottom: 14px;
+        border-bottom: 2px solid var(--ink);
+      }
+      h1 {
+        margin: 0;
+        font-family: "Instrument Serif", Georgia, serif;
+        font-weight: 400;
+        font-size: 34pt;
+        line-height: 0.95;
+        letter-spacing: -0.02em;
+      }
+      h1 em { font-style: italic; color: var(--accent); }
+      .role {
+        margin: 6px 0 0;
+        font-size: 11pt;
+        color: var(--muted);
+        letter-spacing: -0.01em;
+      }
+      .contact {
+        text-align: right;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 8.2pt;
+        line-height: 1.85;
+        color: var(--muted);
+      }
+      .contact a { color: inherit; text-decoration: none; }
+      .contact a:hover { color: var(--accent); }
+
+      .summary {
+        margin: 16px 0 0;
+        max-width: 150mm;
+        font-size: 10.6pt;
+        line-height: 1.55;
+        color: #2b2622;
+      }
+
+      section { margin-top: 20px; }
+      h2 {
+        margin: 0 0 9px;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 8pt;
+        font-weight: 500;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--accent);
+      }
+      .rule { border-top: 1px solid var(--line); margin-bottom: 12px; }
+
+      .row {
+        display: grid;
+        grid-template-columns: 34mm 1fr;
+        gap: 8mm;
+        padding: 7px 0;
+      }
+      .row + .row { border-top: 1px solid var(--line); }
+      .when {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 8pt;
+        color: var(--muted);
+        line-height: 1.7;
+      }
+      .when span { display: block; color: #8b8178; font-size: 7.4pt; }
+      .what h3 {
+        margin: 0;
+        font-size: 11pt;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+      }
+      .what .org { color: var(--accent); font-weight: 500; }
+      .what p { margin: 3px 0 0; color: #46403a; }
+      ul { margin: 4px 0 0; padding-left: 14px; }
+      li { margin: 2px 0; color: #46403a; }
+      li::marker { color: var(--accent); }
+
+      .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm 10mm; }
+      .skill-line { margin: 0 0 6px; }
+      .skill-line b {
+        display: block;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 7.4pt;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: #8b8178;
+        margin-bottom: 1px;
+      }
+      .ach { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm 10mm; }
+      .ach div { font-size: 9.6pt; }
+      .ach b { font-weight: 600; }
+      .ach em { color: var(--accent); font-style: normal; }
+
+      footer {
+        margin-top: 22px;
+        padding-top: 8px;
+        border-top: 1px solid var(--line);
+        font-family: "JetBrains Mono", monospace;
+        font-size: 7.4pt;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: #9a9087;
+        display: flex;
+        justify-content: space-between;
+      }
+
+      @page { size: A4; margin: 0; }
+      @media print {
+        html, body { background: #fff; padding: 0; }
+        .page { box-shadow: none; width: auto; min-height: 0; padding: 14mm 16mm; }
+        .toolbar { display: none; }
+        section { break-inside: avoid; }
+        .row { break-inside: avoid; }
+      }
+      @media (max-width: 780px) {
+        body { padding: 0 0 60px; }
+        .page { width: 100%; padding: 24px 20px; }
+        .toolbar { width: 100%; padding: 12px 16px; }
+        header { flex-direction: column; align-items: flex-start; gap: 10px; }
+        .contact { text-align: left; }
+        .row { grid-template-columns: 1fr; gap: 2px; }
+        .grid2, .ach { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="toolbar">
+      <span>Curriculum Vitae — 2026</span>
+      <button onclick="window.print()">Save as PDF</button>
+    </div>
+
+    <main class="page">
+      <header>
+        <div>
+          <h1>Deepali <em>Kumari</em></h1>
+          <p class="role">Aspiring Software Engineer · B.Sc. Computer Science &amp; Data Analytics</p>
+        </div>
+        <div class="contact">
+          <a href="mailto:deepalixyz01@gmail.com">deepalixyz01@gmail.com</a><br />
+          Patna, Bihar, India<br />
+          <a href="https://github.com/deepali-kumari-iitp">github.com/deepali-kumari-iitp</a><br />
+          <a href="https://www.linkedin.com/in/deepali-kumari-545a23314/">linkedin.com/in/deepali-kumari</a><br />
+          <a href="https://leetcode.com/u/Deep_kumari_2005/">leetcode.com/u/Deep_kumari_2005</a>
+        </div>
+      </header>
+
+      <p class="summary">
+        Computer Science &amp; Data Analytics undergraduate at IIT Patna (CPI 9.0/10) building scalable web
+        applications, explainable machine-learning systems and open-source software. 27+ merged pull
+        requests and a national rank of 40 in OpenCode&rsquo;25.
+      </p>
+
+      <section>
+        <h2>Education</h2>
+        <div class="rule"></div>
+        <div class="row">
+          <div class="when">2024 — 2027<span>Patna, India</span></div>
+          <div class="what">
+            <h3>Indian Institute of Technology, Patna</h3>
+            <p>B.Sc. Computer Science &amp; Data Analytics · CPI 9.0 / 10.0</p>
+            <p>Coursework: Data Structures &amp; Algorithms, OOP, DBMS, Functional Programming.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Experience</h2>
+        <div class="rule"></div>
+
+        <div class="row">
+          <div class="when">Jul — Aug 2026<span>Part-time · Hybrid</span></div>
+          <div class="what">
+            <h3>Project Manager — <span class="org">KrisLuxEco</span></h3>
+            <ul>
+              <li>Led cross-functional teams across technology, marketing, operations and sustainability.</li>
+              <li>Owned timelines, task allocation and delivery tracking across parallel workstreams.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="when">Jun — Aug 2026<span>Internship</span></div>
+          <div class="what">
+            <h3>Front-End Developer Intern — <span class="org">She Safe</span></h3>
+            <p>React.js · JavaScript · HTML · CSS</p>
+            <ul>
+              <li>Built reusable React components for a grocery marketplace redesign.</li>
+              <li>Shipped product grids, category navigation, filters, variants, discounts and cart controls.</li>
+              <li>Delivered UI for Free Healthcare and Behaviour Rating modules, including gamified level maps.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="when">Jan — Apr 2026<span>Remote</span></div>
+          <div class="what">
+            <h3>Web Developer — <span class="org">Dynamisers Solutions</span></h3>
+            <p>WordPress · JavaScript · HTML · CSS</p>
+            <ul>
+              <li>Maintained production sites, content updates and front-end modifications.</li>
+              <li>Resolved UI defects and ran responsive testing across breakpoints.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="when">Dec 2025 — Jul 2026<span>Winter of Code</span></div>
+          <div class="what">
+            <h3>Open Source Contributor — <span class="org">GameHub</span></h3>
+            <ul>
+              <li>Selected contributor at World of Coders Society; shipped dark mode and theme switching to production.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Selected Projects</h2>
+        <div class="rule"></div>
+
+        <div class="row">
+          <div class="when">2026<span>React · FastAPI · SHAP</span></div>
+          <div class="what">
+            <h3>CardioVision 3D — Clinical ML platform</h3>
+            <p>Coronary artery disease prediction from clinical data with SHAP explanations, prediction history, analytics and an interactive 3D heart model.</p>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="when">2026<span>Flutter · WebRTC · Flask</span></div>
+          <div class="what">
+            <h3>AEGIS — Offline-first mesh communication</h3>
+            <p>Peer discovery over mDNS with WebRTC transport, TTL packet deduplication, Ed25519 identity and AES-GCM encryption. Repository: github.com/kripashankarcs3/AEGIS</p>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="when">2026<span>Kotlin · FastAPI · TFLite</span></div>
+          <div class="what">
+            <h3>AuraShield AI — On-device deepfake voice &amp; UPI defense</h3>
+            <p>Captures live call audio in 500ms windows, converts waveforms to Mel-spectrograms via Librosa, classifies synthetic speech on-device with TensorFlow Lite, and locks sensitive UPI apps pending biometric verification.</p>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="when">2026<span>React · FastAPI</span></div>
+          <div class="what">
+            <h3>TYPEUP — Interactive typing platform</h3>
+            <p>Personalised lessons, posture guidance, live speed tracking and a structured 30-day learning plan with performance analytics.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Technical Skills</h2>
+        <div class="rule"></div>
+        <div class="grid2">
+          <p class="skill-line"><b>Languages</b>Python, C++, JavaScript, TypeScript, SQL, Kotlin</p>
+          <p class="skill-line"><b>Frontend</b>React.js, Next.js, Tailwind CSS, HTML, CSS</p>
+          <p class="skill-line"><b>Backend</b>Node.js, Express.js, FastAPI, REST APIs, JWT Authentication</p>
+          <p class="skill-line"><b>Databases</b>PostgreSQL, MongoDB, MySQL</p>
+          <p class="skill-line"><b>AI / ML</b>TensorFlow Lite, NumPy, Scikit-learn, Basic Audio Processing, SHAP</p>
+          <p class="skill-line"><b>Tools &amp; CS</b>Git, GitHub, Postman, VS Code, Android Studio, DSA, OOP, FP, DBMS</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Achievements</h2>
+        <div class="rule"></div>
+        <div class="ach">
+          <div><b>Flipkart GRiD 8.0</b> — <em>National Semi-Finalist</em>, Prompt the Future (Sep 2026)</div>
+          <div><b>OpenCode&rsquo;25</b> — <em>Rank 40 overall</em>, 27+ merged pull requests</div>
+          <div><b>Social Summer of Code 2026</b> — Contributor, 4 merged PRs</div>
+          <div><b>Winter of Code</b> — Selected Contributor, World of Coders Society</div>
+          <div><b>GirlScript Summer of Code</b> — Contributor</div>
+          <div><b>IIT Patna</b> — CPI 9.0 / 10.0</div>
+        </div>
+      </section>
+
+      <footer>
+        <span>Deepali Kumari</span>
+        <span>Portfolio · 2026</span>
+      </footer>
+    </main>
+  </body>
+</html>

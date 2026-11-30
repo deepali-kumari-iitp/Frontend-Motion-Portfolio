@@ -1,0 +1,9 @@
+node_modules
+dist
+.netlify
+.freebuff
+*.tsbuildinfo
+.env
+.env.*
+.DS_Store
+

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#090909" />
+  <rect x="0.5" y="0.5" width="63" height="63" rx="13.5" fill="none" stroke="#B85C27" stroke-opacity="0.45" />
+  <text
+    x="32"
+    y="43"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="30"
+    fill="#F5EDE4"
+    letter-spacing="-1"
+  >DK</text>
+  <circle cx="49.5" cy="41.5" r="2.4" fill="#D98242" />
+</svg>
